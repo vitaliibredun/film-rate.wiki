@@ -80,16 +80,16 @@ This API is based on the ideas of the RESTful API.
 ``` json
 {
     "id": 1,
-    "name": "nisi eiusmod",
-    "description": "adipisicing",
-    "releaseDate": "1967-03-25",
-    "duration": 100,
+    "name": "Some name of the film",
+    "description": "Some description of the film",
+    "releaseDate": "1994-05-12",
+    "duration": 120,
     "likes": null,
     "genres": null,
     "directors": null,
     "mpa": {
         "id": 1,
-        "name": null
+        "name": "Name of the MPA"
     }
 }
 ```
