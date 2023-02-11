@@ -1,8 +1,5 @@
 ```java
-var s = "JavaScript syntax highlighting";
-```
-  
-<dependencies>
+        <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
@@ -37,3 +34,4 @@ var s = "JavaScript syntax highlighting";
 			<version>3.0.0</version>
 		</dependency>
 	</dependencies>
+```
