@@ -1,4 +1,5 @@
-<span style="color: red;"> dependencies </span>        
+var s = "JavaScript syntax highlighting";
+alert(s);     
 <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
