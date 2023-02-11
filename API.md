@@ -8,7 +8,7 @@ This API is based on the ideas of the RESTful API.
 
 # Users
 
-## Creat a user
+## Create a user
 
 **POST** `/users`
 
