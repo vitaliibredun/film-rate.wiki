@@ -1,4 +1,4 @@
-```java
+```xml
         <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
