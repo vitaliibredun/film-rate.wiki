@@ -1,4 +1,6 @@
-```var s = "JavaScript syntax highlighting";```
+```java
+var s = "JavaScript syntax highlighting";
+```
   
 <dependencies>
 		<dependency>
