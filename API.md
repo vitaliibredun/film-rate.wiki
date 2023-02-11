@@ -93,3 +93,53 @@ This API is based on the ideas of the RESTful API.
     }
 }
 ```
+
+## Show films by rating
+
+**GET** `/popular`
+
+- param:
+   - count(Integer): limit of the film's list(defaultValue = "10", required = false)
+- return:
+
+``` json
+[
+ {
+    "id": 1,
+    "name": "Some name of the film",
+    "description": "Some description of the film",
+    "releaseDate": "1994-05-12",
+    "duration": 120,
+    "likes": null,
+    "genres": {
+        "id": 2,
+        "name": "Name of the genre",
+    }
+    "directors": null,
+    "mpa": {
+        "id": 1,
+        "name": "Name of the MPA"
+    }
+ },
+ {
+    "id": 3,
+    "name": "Some name of the film",
+    "description": "Some description of the film",
+    "releaseDate": "2002-04-10",
+    "duration": 140,
+    "likes": null,
+    "genres": {
+        "id": 4,
+        "name": "Name of the genre",
+    }
+    "directors": {
+        "id": 2,
+        "name": "Name of the director",
+    }
+    "mpa": {
+        "id": 5,
+        "name": "Name of the MPA"
+    }
+ }
+]
+```
