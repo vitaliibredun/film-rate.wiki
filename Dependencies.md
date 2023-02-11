@@ -1,4 +1,4 @@
-<span style="color: red;"><dependencies></span>        
+<span style="color: red;"> <dependencies> </span>        
 <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
