@@ -1,4 +1,4 @@
-        <dependencies><span style="color:blue">some *<dependencies>* text</span>.
+        <dependencies><span style="color:blue">some <dependencies> text</span>.
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
