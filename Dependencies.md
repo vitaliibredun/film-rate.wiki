@@ -1,4 +1,3 @@
-`
          <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
@@ -34,4 +33,3 @@
 			<version>3.0.0</version>
 		</dependency>
 	</dependencies>
-`
